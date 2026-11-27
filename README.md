@@ -91,6 +91,10 @@ It runs against your own Claude Code setup and uses your Claude usage: 70 short 
 /plugin uninstall tool-picker@tool-picker
 ```
 
+## Also by me
+
+[context-meter](https://github.com/Shrey-Parikh31/context-meter): shows how full your Claude Code chat's context is, right above the prompt, warns at 50% and 75%, and adds `/handoff` to move the work into a fresh chat.
+
 ## License
 
 MIT
